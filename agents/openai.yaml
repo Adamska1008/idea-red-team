@@ -1,0 +1,7 @@
+interface:
+  display_name: "Research Idea Red Team"
+  short_description: "Harsh novelty and venue-fit gate"
+  default_prompt: "Use $research-idea-red-team to red-team this research idea before implementation."
+
+policy:
+  allow_implicit_invocation: true
